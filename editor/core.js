@@ -17,7 +17,7 @@
     HWHD10: { w: 320, h: 360, name: 'Kids watch', xml: true },
     HWHD12: { w: 240, h: 240, name: 'Kids watch (small)', xml: true },
     HWHD13: { w: 408, h: 480, name: 'Watch Fit 3–5', untested: true, aod: { limit: 20 } },
-    HWHD14: { w: 286, h: 482, name: 'Band 11', untested: true, aod: { limit: 20 } },
+    HWHD14: { w: 286, h: 482, name: 'Band 11 / 11 Pro', version: '2.1.1', thumb: [160, 270], cover: [570, 960], icon: [231, 390], fonts: 'band', font: 149, aod: { limit: 20, minor: 2 } },
   };
   // Text fonts built into the devices: code -> [pixel size, family]
   const FONTS = {};
