@@ -1,0 +1,23 @@
+name: Build HTML
+on:
+  push:
+    branches: [main]
+    paths: ['editor/**', 'tools/build-page.py', '.github/workflows/build.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build single-file HTML editor
+        run: python3 tools/build-page.py
+      - name: Upload built HTML artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: huawei-watchface-editor-html
+          path: dist/huawei-watchface-editor.html
